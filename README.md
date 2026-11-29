@@ -6,11 +6,11 @@
 <p align="center">
   <a href="https://www.npmjs.com/package/antd-boolean-select"><img src="https://img.shields.io/npm/v/antd-boolean-select" alt="npm version" /></a>
   <a href="https://www.npmjs.com/package/antd-boolean-select"><img src="https://img.shields.io/npm/dm/antd-boolean-select" alt="npm downloads" /></a>
-  <a href="https://github.com/Czw96/antd-boolean-select/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/antd-boolean-select" alt="license" /></a>
-  <a href="https://github.com/Czw96/antd-boolean-select"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome" /></a>
+  <a href="https://github.com/29dev-code/antd-boolean-select/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/antd-boolean-select" alt="license" /></a>
+  <a href="https://github.com/29dev-code/antd-boolean-select"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs Welcome" /></a>
 </p>
 
-中文 | [English](https://github.com/Czw96/antd-boolean-select/blob/master/README_EN.md)
+中文 | [English](https://github.com/29dev-code/antd-boolean-select/blob/master/README_EN.md)
 
 ---
 
@@ -239,7 +239,7 @@ setEnabled(null);  // Select 回到 placeholder 状态
 ## 本地开发
 
 ```bash
-git clone https://github.com/Czw96/antd-boolean-select.git
+git clone https://github.com/29dev-code/antd-boolean-select.git
 cd antd-boolean-select
 npm install
 
@@ -250,4 +250,4 @@ npm run preview     # 启动预览页面
 
 ## 许可证
 
-MIT © Czw96
+MIT © 29dev
