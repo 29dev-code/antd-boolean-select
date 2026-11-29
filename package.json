@@ -1,6 +1,6 @@
 {
   "name": "antd-boolean-select",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "An Ant Design Select wrapper for boolean values, with customizable true/false labels and configurable empty value behavior.",
   "type": "module",
   "main": "./dist/index.cjs",
