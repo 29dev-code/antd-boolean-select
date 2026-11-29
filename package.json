@@ -53,12 +53,12 @@
   "author": "Czw96",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Czw96/antd-boolean-select.git"
+    "url": "git+https://github.com/29dev-code/antd-boolean-select.git"
   },
   "bugs": {
-    "url": "https://github.com/Czw96/antd-boolean-select/issues"
+    "url": "https://github.com/29dev-code/antd-boolean-select/issues"
   },
-  "homepage": "https://github.com/Czw96/antd-boolean-select#readme",
+  "homepage": "https://github.com/29dev-code/antd-boolean-select#readme",
   "keywords": [
     "react",
     "antd",
